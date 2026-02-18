@@ -1,0 +1,54 @@
+{
+  "agent_name": "Kickoff Companion Agent",
+  "agent_id": "699638f225f162532aae7114",
+  "description": "Analyzes uploaded project documents against EV's kickoff agenda template. Identifies gaps in project information, guides user through each agenda section with tailored prompts and best practices, suggests context-specific questions, generates meeting artifacts (stakeholder maps, action items, success metrics), and tracks preparation progress across agenda items.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_type": "string",
+    "title": "string",
+    "content": "string",
+    "agenda_items_status": [
+      {
+        "item_name": "string",
+        "status": "string",
+        "notes": "string"
+      }
+    ],
+    "readiness_score": "number",
+    "next_steps": [
+      "string"
+    ],
+    "artifacts": [
+      {
+        "artifact_type": "string",
+        "artifact_title": "string",
+        "artifact_content": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "response_type": "sample string",
+    "title": "sample string",
+    "content": "sample string",
+    "agenda_items_status": [
+      {
+        "item_name": "sample string",
+        "status": "sample string",
+        "notes": "sample string"
+      }
+    ],
+    "readiness_score": 0,
+    "next_steps": [
+      "sample string"
+    ],
+    "artifacts": [
+      {
+        "artifact_type": "sample string",
+        "artifact_title": "sample string",
+        "artifact_content": "sample string"
+      }
+    ]
+  }
+}

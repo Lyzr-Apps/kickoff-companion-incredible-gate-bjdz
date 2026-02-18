@@ -1,0 +1,31 @@
+{
+  "agents": [
+    {
+      "agent_id": "699638f225f162532aae7114",
+      "agent_name": "Kickoff Companion Agent",
+      "agent_type": "single",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "has_knowledge_base": true,
+      "rag_id": "699638cee12ce168202c672f",
+      "rag_name": "evkickoffagendatemplateevw2",
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false,
+      "response_schema_file": "response_schemas/kickoff_companion_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "699638cee12ce168202c672f",
+      "rag_name": "evkickoffagendatemplateevw2",
+      "display_name": "EV Kickoff Agenda Template",
+      "description": "EV's client-facing kickoff agenda template defining the structure, agenda items, discussion points, and best practices for project kickoff meetings",
+      "ingested_files": [
+        "https://asset.lyzr.app/zA2DaDYQ"
+      ],
+      "ingestion_status": "pending_retry"
+    }
+  ],
+  "schedules": []
+}
