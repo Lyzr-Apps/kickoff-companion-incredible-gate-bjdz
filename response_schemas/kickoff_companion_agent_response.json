@@ -1,7 +1,7 @@
 {
   "agent_name": "Kickoff Companion Agent",
   "agent_id": "699638f225f162532aae7114",
-  "description": "Analyzes uploaded project documents against EV's kickoff agenda template. Identifies gaps in project information, guides user through each agenda section with tailored prompts and best practices, suggests context-specific questions, generates meeting artifacts (stakeholder maps, action items, success metrics), and tracks preparation progress across agenda items.",
+  "description": "Analyzes uploaded project documents against EV's kickoff agenda template. Identifies gaps in project information, guides user through each agenda section with tailored prompts and best practices, suggests context-specific questions, generates meeting artifacts (stakeholder maps, action items, success metrics, and a complete Client-Facing Kickoff Agenda document), and tracks preparation progress across agenda items.",
   "agent_type": "json",
   "accessor": "result",
   "auto_generated": true,
